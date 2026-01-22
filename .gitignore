@@ -1,0 +1,4 @@
+__pycache__/
+kg_result.json
+knowledge_graph.html
+*.log
